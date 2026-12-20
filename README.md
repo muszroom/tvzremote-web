@@ -34,9 +34,13 @@ sh scripts/generate-og.sh
 
 Każdy push na `main` uruchamia workflow [`.github/workflows/pages.yml`](.github/workflows/pages.yml) i publikuje stronę na GitHub Pages. Folder `design/` zostaje w repozytorium jako źródło projektu i nie trafia na produkcję.
 
-Repozytorium musi być **publiczne**, jeśli konto jest na planie GitHub Free (Pages dla prywatnych repozytoriów wymaga GitHub Pro).
+Repozytorium `muszroom/tvzremote-web` jest teraz **prywatne**. Plan GitHub Free publikuje Pages tylko z publicznych repozytoriów. Zanim domena zadziała:
 
-W ustawieniach repozytorium: **Settings › Pages › Source: GitHub Actions**.
+1. https://github.com/muszroom/tvzremote-web › **Settings › General › Danger Zone › Change repository visibility › Public**
+2. **Settings › Pages › Source: GitHub Actions** (workflow może też włączyć Pages sam przy następnym pushu na `main`)
+3. Zakładka **Actions** › **Deploy GitHub Pages** › **Re-run jobs**, jeśli pierwszy przebieg był przed zmianą widoczności
+
+Albo zostaw repo prywatne i przejdź na GitHub Pro.
 
 ---
 
@@ -50,12 +54,13 @@ GitHub zaleca najpierw dodać domenę w ustawieniach repozytorium, a dopiero pot
 
 ### 1. Włącz GitHub Pages i wpisz domenę
 
-1. Wejdź na https://github.com/muszroom/tvzremote-web
-2. **Settings › Pages**
-3. **Build and deployment › Source**: wybierz **GitHub Actions**
-4. Poczekaj, aż workflow **Deploy GitHub Pages** na `main` zakończy się na zielono (zakładka **Actions**)
-5. W **Custom domain** wpisz `tvzremote.app` i kliknij **Save**
-6. Jeśli GitHub pokaże komunikat DNS Check – na tym etapie może być jeszcze czerwony; to normalne, dopóki nie ustawisz rekordów w Hostingerze
+1. Ustaw repozytorium jako publiczne (albo GitHub Pro) — patrz sekcja Publikacja powyżej
+2. Wejdź na https://github.com/muszroom/tvzremote-web
+3. **Settings › Pages**
+4. **Build and deployment › Source**: wybierz **GitHub Actions**
+5. Poczekaj, aż workflow **Deploy GitHub Pages** na `main` zakończy się na zielono (zakładka **Actions**)
+6. W **Custom domain** wpisz `tvzremote.app` i kliknij **Save**
+7. Jeśli GitHub pokaże komunikat DNS Check – na tym etapie może być jeszcze czerwony; to normalne, dopóki nie ustawisz rekordów w Hostingerze
 
 Plik `CNAME` z wartością `tvzremote.app` jest już w repozytorium.
 
