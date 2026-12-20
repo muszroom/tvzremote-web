@@ -1,15 +1,1752 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://tvzremote.app/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/pl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/it/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/nl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/sv/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/tr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/uk/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/ar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/hi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/id/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/ms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/th/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/vi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/tl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/"/>
   </url>
   <url>
     <loc>https://tvzremote.app/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/support"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/support"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/support"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/support"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/support"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/support"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/support"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/support"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/support"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/support"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/support"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/support"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/support"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/support"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/support"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/pl/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/support"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/support"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/support"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/support"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/support"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/support"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/support"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/support"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/support"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/support"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/support"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/support"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/support"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/support"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/support"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/de/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/support"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/support"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/support"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/support"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/support"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/support"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/support"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/support"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/support"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/support"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/support"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/support"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/support"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/support"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/support"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/fr/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/support"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/support"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/support"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/support"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/support"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/support"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/support"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/support"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/support"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/support"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/support"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/support"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/support"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/support"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/support"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/es/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/support"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/support"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/support"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/support"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/support"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/support"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/support"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/support"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/support"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/support"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/support"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/support"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/support"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/support"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/support"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/it/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/support"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/support"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/support"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/support"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/support"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/support"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/support"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/support"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/support"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/support"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/support"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/support"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/support"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/support"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/support"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/pt/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/support"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/support"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/support"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/support"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/support"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/support"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/support"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/support"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/support"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/support"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/support"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/support"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/support"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/support"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/support"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/nl/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/support"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/support"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/support"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/support"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/support"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/support"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/support"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/support"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/support"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/support"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/support"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/support"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/support"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/support"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/support"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/sv/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/support"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/support"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/support"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/support"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/support"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/support"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/support"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/support"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/support"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/support"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/support"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/support"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/support"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/support"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/support"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/tr/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/support"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/support"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/support"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/support"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/support"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/support"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/support"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/support"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/support"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/support"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/support"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/support"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/support"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/support"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/support"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/ru/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/support"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/support"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/support"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/support"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/support"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/support"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/support"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/support"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/support"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/support"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/support"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/support"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/support"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/support"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/support"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/uk/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/support"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/support"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/support"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/support"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/support"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/support"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/support"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/support"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/support"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/support"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/support"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/support"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/support"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/support"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/support"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/ar/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/support"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/support"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/support"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/support"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/support"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/support"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/support"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/support"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/support"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/support"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/support"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/support"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/support"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/support"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/support"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/hi/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/support"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/support"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/support"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/support"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/support"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/support"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/support"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/support"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/support"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/support"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/support"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/support"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/support"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/support"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/support"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/id/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/support"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/support"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/support"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/support"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/support"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/support"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/support"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/support"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/support"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/support"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/support"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/support"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/support"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/support"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/support"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/ms/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/support"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/support"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/support"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/support"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/support"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/support"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/support"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/support"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/support"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/support"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/support"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/support"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/support"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/support"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/support"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/th/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/support"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/support"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/support"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/support"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/support"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/support"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/support"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/support"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/support"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/support"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/support"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/support"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/support"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/support"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/support"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/vi/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/support"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/support"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/support"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/support"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/support"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/support"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/support"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/support"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/support"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/support"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/support"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/support"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/support"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/support"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/support"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/tl/support</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/support"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/support"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/support"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/support"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/support"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/support"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/support"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/support"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/support"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/support"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/support"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/support"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/support"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/support"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/support"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/support"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/support"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/support"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/support"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/support"/>
   </url>
   <url>
     <loc>https://tvzremote.app/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/privacy"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/privacy"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/pl/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/privacy"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/privacy"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/de/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/privacy"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/privacy"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/fr/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/privacy"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/privacy"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/es/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/privacy"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/privacy"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/it/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/privacy"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/privacy"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/pt/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/privacy"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/privacy"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/nl/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/privacy"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/privacy"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/sv/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/privacy"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/privacy"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/tr/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/privacy"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/privacy"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/ru/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/privacy"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/privacy"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/uk/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/privacy"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/privacy"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/ar/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/privacy"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/privacy"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/hi/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/privacy"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/privacy"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/id/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/privacy"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/privacy"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/ms/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/privacy"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/privacy"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/th/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/privacy"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/privacy"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/vi/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/privacy"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/privacy"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/tl/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/privacy"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/privacy"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/privacy"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/privacy"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/privacy"/>
   </url>
   <url>
     <loc>https://tvzremote.app/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/terms"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/terms"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/terms"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/terms"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/terms"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/terms"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/terms"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/pl/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/terms"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/terms"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/terms"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/terms"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/terms"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/terms"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/terms"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/de/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/terms"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/terms"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/terms"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/terms"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/terms"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/terms"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/terms"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/fr/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/terms"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/terms"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/terms"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/terms"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/terms"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/terms"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/terms"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/es/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/terms"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/terms"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/terms"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/terms"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/terms"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/terms"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/terms"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/it/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/terms"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/terms"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/terms"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/terms"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/terms"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/terms"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/terms"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/pt/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/terms"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/terms"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/terms"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/terms"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/terms"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/terms"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/terms"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/nl/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/terms"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/terms"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/terms"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/terms"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/terms"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/terms"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/terms"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/sv/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/terms"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/terms"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/terms"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/terms"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/terms"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/terms"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/terms"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/tr/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/terms"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/terms"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/terms"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/terms"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/terms"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/terms"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/terms"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/ru/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/terms"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/terms"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/terms"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/terms"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/terms"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/terms"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/terms"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/uk/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/terms"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/terms"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/terms"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/terms"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/terms"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/terms"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/terms"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/ar/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/terms"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/terms"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/terms"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/terms"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/terms"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/terms"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/terms"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/hi/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/terms"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/terms"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/terms"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/terms"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/terms"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/terms"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/terms"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/id/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/terms"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/terms"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/terms"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/terms"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/terms"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/terms"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/terms"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/ms/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/terms"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/terms"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/terms"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/terms"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/terms"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/terms"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/terms"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/th/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/terms"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/terms"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/terms"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/terms"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/terms"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/terms"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/terms"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/vi/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/terms"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/terms"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/terms"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/terms"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/terms"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/terms"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/terms"/>
+  </url>
+  <url>
+    <loc>https://tvzremote.app/tl/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tvzremote.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://tvzremote.app/pl/terms"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://tvzremote.app/de/terms"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://tvzremote.app/fr/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://tvzremote.app/es/terms"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://tvzremote.app/it/terms"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://tvzremote.app/pt/terms"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://tvzremote.app/nl/terms"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://tvzremote.app/sv/terms"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://tvzremote.app/tr/terms"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://tvzremote.app/ru/terms"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tvzremote.app/uk/terms"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://tvzremote.app/ar/terms"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://tvzremote.app/hi/terms"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://tvzremote.app/id/terms"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://tvzremote.app/ms/terms"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://tvzremote.app/th/terms"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://tvzremote.app/vi/terms"/>
+    <xhtml:link rel="alternate" hreflang="tl" href="https://tvzremote.app/tl/terms"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tvzremote.app/terms"/>
   </url>
 </urlset>

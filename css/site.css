@@ -67,6 +67,24 @@ body {
   font-weight: 400;
   line-height: 1.5;
 }
+html[lang="ru"] body,
+html[lang="uk"] body { font-family: Outfit, "Noto Sans", system-ui, sans-serif; }
+html[lang="ar"] body { font-family: Outfit, "Noto Sans Arabic", system-ui, sans-serif; }
+html[lang="hi"] body { font-family: Outfit, "Noto Sans Devanagari", system-ui, sans-serif; }
+html[lang="th"] body { font-family: Outfit, "Noto Sans Thai", system-ui, sans-serif; }
+html[lang="vi"] body { font-family: Outfit, "Noto Sans", system-ui, sans-serif; }
+html[lang="ru"] .kicker,
+html[lang="uk"] .kicker,
+html[lang="ar"] .kicker,
+html[lang="hi"] .kicker,
+html[lang="th"] .kicker,
+html[lang="ru"] .price .when,
+html[lang="uk"] .price .when,
+html[lang="ar"] .price .when,
+html[lang="hi"] .price .when,
+html[lang="th"] .price .when {
+  font-family: inherit;
+}
 
 img, svg { display: block; max-width: 100%; }
 
@@ -81,7 +99,7 @@ summary:focus-visible,
 
 .skip {
   position: absolute;
-  left: 12px;
+  inset-inline-start: 12px;
   top: -48px;
   z-index: 20;
   background: var(--sun);
@@ -118,6 +136,19 @@ summary:focus-visible,
 .brand-sm .wordmark { font-size: 22px; }
 .wordmark b { font-weight: 800; }
 .wordmark span { font-weight: 400; color: var(--text-2); }
+.wordmark, .ltr {
+  unicode-bidi: isolate;
+  direction: ltr;
+}
+span.ltr {
+  unicode-bidi: isolate;
+  direction: ltr;
+}
+span.ltr-block {
+  display: inline-block;
+  max-width: 100%;
+  text-align: start;
+}
 
 .site-header {
   display: flex;
@@ -141,6 +172,49 @@ summary:focus-visible,
 .nav-main a.btn-coral,
 .nav-main a.btn-coral:hover { color: var(--bg); }
 
+.inner-tools {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.lang { position: relative; }
+.lang summary {
+  list-style: none;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--text-2);
+  padding: 8px 0;
+}
+.lang summary::-webkit-details-marker { display: none; }
+.lang summary:hover { color: var(--coral); }
+.lang ul {
+  position: absolute;
+  inset-inline-end: 0;
+  top: calc(100% + 8px);
+  z-index: 30;
+  margin: 0;
+  padding: 8px;
+  list-style: none;
+  min-width: 180px;
+  max-height: min(70vh, 420px);
+  overflow: auto;
+  background: var(--surface);
+  border: 1px solid var(--surface-2);
+  border-radius: 16px;
+  box-shadow: 0 16px 40px rgba(0,0,0,0.35);
+}
+.lang li a {
+  display: block;
+  padding: 8px 12px;
+  border-radius: 10px;
+  color: var(--text);
+  font-weight: 600;
+}
+.lang li a:hover,
+.lang li a[aria-current="page"] { color: var(--coral); background: var(--surface-2); }
+
 .btn {
   display: inline-flex;
   align-items: center;
@@ -149,6 +223,9 @@ summary:focus-visible,
   font-weight: 700;
   box-sizing: border-box;
   text-align: center;
+  max-width: 100%;
+  white-space: normal;
+  line-height: 1.2;
 }
 .btn-coral {
   background: var(--coral);
@@ -546,6 +623,7 @@ em { font-style: normal; }
   line-height: 1.02;
   font-weight: 800;
   letter-spacing: -0.045em;
+  overflow-wrap: break-word;
 }
 .problem h2 .m1 { color: var(--muted); }
 .problem h2 .m2 { color: var(--text-2); }
@@ -584,6 +662,7 @@ em { font-style: normal; }
 .lock-copy h2, .photos h2 {
   font-size: 72px;
   line-height: 1;
+  overflow-wrap: break-word;
 }
 .lock-copy > p, .photos .intro {
   font-size: 21px;
@@ -692,6 +771,7 @@ em { font-style: normal; }
   padding: 16px 26px;
   font-size: 21px;
   font-weight: 700;
+  max-width: 100%;
 }
 .chip-lg {
   padding: 18px 30px;
@@ -851,6 +931,7 @@ em { font-style: normal; }
   line-height: 1;
   font-weight: 800;
   letter-spacing: -0.045em;
+  overflow-wrap: break-word;
 }
 .cta .btn { position: relative; }
 
@@ -903,6 +984,7 @@ em { font-style: normal; }
   line-height: 1.05;
   font-weight: 800;
   letter-spacing: -0.04em;
+  overflow-wrap: break-word;
 }
 .inner .sub {
   font-size: 19px;
@@ -910,6 +992,11 @@ em { font-style: normal; }
   color: var(--text-2);
 }
 .updated { font-size: 15px; color: var(--text-2); }
+.bind-note {
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--sun);
+}
 .contact-card {
   background: var(--surface);
   border-radius: 24px;
@@ -945,6 +1032,7 @@ em { font-style: normal; }
   line-height: 1.6;
   color: var(--text-2);
   white-space: pre-line;
+  overflow-wrap: anywhere;
 }
 .inner-links { font-size: 14px; color: var(--text-2); }
 .inner-links a { color: var(--text); text-decoration: underline; }
@@ -955,14 +1043,15 @@ em { font-style: normal; }
   border-radius: 24px;
   padding: 28px 32px;
 }
-.short p { font-size: 19px; line-height: 1.55; font-weight: 600; }
+.short p { font-size: 19px; line-height: 1.55; font-weight: 600; overflow-wrap: anywhere; }
 .legal section { display: flex; flex-direction: column; gap: 10px; }
-.legal h2 { font-size: 24px; font-weight: 700; }
+.legal h2 { font-size: 24px; font-weight: 700; overflow-wrap: break-word; }
 .legal section p {
   font-size: 16px;
   line-height: 1.65;
   color: var(--text-2);
   white-space: pre-line;
+  overflow-wrap: anywhere;
 }
 
 .not-found {
@@ -1011,7 +1100,17 @@ em { font-style: normal; }
 @media (max-width: 760px) {
   :root { --pad: 20px; }
   .hide-sm { display: none !important; }
-  .hero h1 { font-size: 56px !important; }
+  .site-header,
+  .footer-inner,
+  .not-found { position: relative; }
+  .lang { position: static; }
+  .lang ul {
+    inset-inline: 0;
+    width: auto;
+    min-width: 0;
+    max-width: none;
+  }
+  .hero h1 { font-size: 56px !important; overflow-wrap: break-word; }
   .problem h2, .lock-copy h2, .photos h2 { font-size: 48px !important; }
   .num { font-size: 88px !important; }
   .more h2, .how h2, .pricing h2, .faq h2, .cta h2, .inner h1 { font-size: 40px !important; }
@@ -1025,6 +1124,8 @@ em { font-style: normal; }
 
 @media (max-width: 430px) {
   .hero h1 { font-size: 44px !important; }
+  .problem h2, .lock-copy h2, .photos h2 { font-size: 36px !important; }
+  .cta h2, .inner h1 { font-size: 32px !important; }
   .lede, .problem p, .lock-copy > p { font-size: 18px; }
   .phone-hero .phone-screen { width: 300px; height: 649px; }
   .phone-hero .rs {
@@ -1043,3 +1144,25 @@ em { font-style: normal; }
   .hero h1 { font-size: 40px !important; }
   .nav-main { gap: 12px; }
 }
+
+/* Arabic: mirror chrome, keep mockups and brand names readable */
+[dir="rtl"] .badge-hero {
+  right: auto;
+  left: -8px;
+  transform: rotate(-6deg);
+}
+[dir="rtl"] .badge-tv {
+  right: auto;
+  left: 4%;
+  transform: rotate(-5deg);
+}
+[dir="rtl"] .cta-sun {
+  right: auto;
+  left: -60px;
+}
+[dir="rtl"] .phone,
+[dir="rtl"] .marquee,
+[dir="rtl"] .ls-time { direction: ltr; }
+[dir="rtl"] .price p,
+[dir="rtl"] .fine,
+[dir="rtl"] .legal-note { unicode-bidi: plaintext; }

@@ -4,15 +4,21 @@ Statyczna strona aplikacji **tvz remote** (HTML + CSS, bez frameworków i bez za
 
 ## Strony
 
+Angielski jest domyślny i bez prefiksu. Pozostałe języki: `pl`, `de`, `fr`, `es`, `it`, `pt`, `nl`, `sv`, `tr`, `ru`, `uk`, `ar`, `hi`, `id`, `ms`, `th`, `vi`, `tl`.
+
 | Adres | Plik |
 | --- | --- |
 | `/` | `index.html` |
 | `/support` | `support/index.html` |
 | `/privacy` | `privacy/index.html` |
 | `/terms` | `terms/index.html` |
+| `/<kod>/` | `<kod>/index.html` |
+| `/<kod>/support` | `<kod>/support/index.html` |
+| `/<kod>/privacy` | `<kod>/privacy/index.html` |
+| `/<kod>/terms` | `<kod>/terms/index.html` |
 | 404 | `404.html` |
 
-Folder `pl/` jest zarezerwowany pod przyszłą wersję polską (`/pl/`). Na razie bez treści.
+Źródła tłumaczeń: `scripts/i18n/`. Po zmianie tekstu uruchom `python3 scripts/build-site.py`.
 
 Logo na stronie: [`assets/logo.svg`](assets/logo.svg) (kopia [`design/brand/logo.svg`](design/brand/logo.svg)). Podmiana jednego pliku `assets/logo.svg` zmienia logo w nagłówku, na ekranie blokady w makiecie i w Open Graph po ponownym wygenerowaniu `assets/og.png`. Napis **tvz remote** to zwykły tekst (wordmark W2).
 
@@ -137,12 +143,15 @@ Jeśli **Enforce HTTPS** jest wyszarzone, poczekaj na DNS i odśwież stronę us
 
 ## Placeholdery do uzupełnienia przed startem
 
-W treściach zostają widoczne, dopóki nie zostaną uzupełnione:
+Uzupełnione:
+
+- `[COMPANY NAME]` = PAF WORKS spółka z ograniczoną odpowiedzialnością
+- `[ADDRESS]` = Gdańska 31, 85-005 Bydgoszcz, Poland
+- `[COUNTRY]` = Poland
+
+Zostają widoczne, dopóki nie zostaną uzupełnione:
 
 - `[APP STORE LINK]`
-- `[COMPANY NAME]`
-- `[ADDRESS]`
-- `[COUNTRY]`
 - `[LAUNCH DATE]`
 
 Po pojawieniu się App Store ID odkomentuj w `<head>` każdej strony:
