@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>tvz remote – support</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&amp;family=JetBrains+Mono&amp;display=swap">
+<style>
+body{margin:0;background:#2A1B17}
+a{color:#FFF4E6}a:hover{color:#FF5B4A}
+@media (max-width:720px){.wrap{padding:0 20px !important}.h1{font-size:40px !important}}
+</style>
+</helmet>
+<div style="font-family:Outfit,system-ui,sans-serif;color:#FFF4E6;background:#2A1B17;min-height:100vh">
+<header class="wrap" style="max-width:880px;margin:0 auto;padding:24px 32px;display:flex;align-items:center;justify-content:space-between;gap:16px">
+<a href="Main.dc.html" style="display:flex;align-items:center;gap:12px;text-decoration:none" aria-label="tvz remote home">
+<svg width="36" height="36" viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="6" width="40" height="40" rx="12" fill="#FF5B4A"></rect><circle cx="22" cy="26" r="11.2" fill="none" stroke="#FFF4E6" stroke-width="8.6"></circle><path d="M19.3 16.4 L22 13.7 L24.7 16.4 M19.3 35.6 L22 38.3 L24.7 35.6 M12.4 23.3 L9.7 26 L12.4 28.7 M31.6 23.3 L34.3 26 L31.6 28.7" fill="none" stroke="#FF5B4A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="22" cy="26" r="3.6" fill="#FFF4E6"></circle><circle cx="41" cy="7" r="6" fill="#FFC93C"></circle></svg>
+<span style="font-size:22px;letter-spacing:-0.04em"><span style="font-weight:800">tvz</span> <span style="font-weight:400;color:#BFA9A0">remote</span></span>
+</a>
+<a href="Main.dc.html" style="font-size:16px;font-weight:600;color:#BFA9A0;text-decoration:none">← home</a>
+</header>
+<main class="wrap" style="max-width:880px;margin:0 auto;padding:32px 32px 96px;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:16px">
+<h1 class="h1" style="margin:0;font-size:56px;line-height:1.05;font-weight:800;letter-spacing:-0.04em">support</h1>
+<p style="margin:0;font-size:19px;line-height:1.5;color:#BFA9A0">most problems are fixed in a minute. start here, and if you're still stuck, write to us. a real person answers, usually within one working day.</p>
+</div>
+<div style="background:#3A2621;border-radius:24px;padding:32px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between">
+<div style="flex:1 1 360px;min-width:0"><h2 style="margin:0;font-size:24px;font-weight:700">write to us</h2><p style="margin:8px 0 0;font-size:16px;line-height:1.55;color:#BFA9A0">tell us your tv brand and model. in the app, settings › diagnostics › copy report adds the technical details for you. it never contains passwords, keys or pairing codes.</p></div>
+<a href="mailto:hello@tvzremote.app" style="background:#FF5B4A;color:#2A1B17;font-weight:700;font-size:17px;padding:14px 26px;border-radius:999px;min-height:52px;box-sizing:border-box;display:inline-flex;align-items:center;text-decoration:none">hello@tvzremote.app</a>
+</div>
+<sc-for list="{{groups}}" as="g" hint-placeholder-count="4">
+<section style="display:flex;flex-direction:column;gap:12px">
+<h2 style="margin:0;font-size:28px;font-weight:800;letter-spacing:-0.03em">{{g.title}}</h2>
+<sc-for list="{{g.items}}" as="q" hint-placeholder-count="2">
+<details style="background:#3A2621;border-radius:16px;padding:18px 22px">
+<summary style="cursor:pointer;font-size:18px;font-weight:700;min-height:28px">{{q.q}}</summary>
+<p style="margin:12px 0 0;font-size:16px;line-height:1.6;color:#BFA9A0;white-space:pre-line">{{q.a}}</p>
+</details>
+</sc-for>
+</section>
+</sc-for>
+<p style="margin:0;font-size:14px;color:#BFA9A0"><a href="Privacy.dc.html">privacy</a> · <a href="Terms.dc.html">terms</a> · subscriptions: iphone settings › your name › subscriptions</p>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1430}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      groups: [
+        { title: 'connecting', items: [
+          { q: 'my tv doesn\u2019t show up', a: '1. put the iphone and the tv on the same wi-fi (not a guest network).\n2. make sure the tv is on.\n3. iphone settings › privacy & security › local network: turn on tvz remote.\n4. still nothing? on the search screen, type the tv\u2019s ip address. you\u2019ll find it in the tv\u2019s network settings.' },
+          { q: 'it connected once, now it doesn\u2019t', a: 'routers sometimes give the tv a new address. tvz remote looks for it again by itself. if it can\u2019t, remove the tv in settings › saved tvs and add it again.' }
+        ]},
+        { title: 'by brand', items: [
+          { q: 'samsung', a: 'the first time, your tv asks whether to allow tvz remote. choose allow with your samsung remote. if you chose deny: tv settings › general › external device manager › device connection manager › device list, then allow it there.' },
+          { q: 'lg', a: 'the tv shows a request from \u201clg remote app\u201d. that is the name lg uses for remote apps, so it\u2019s us: accept it with your lg remote. lg connect apps must be on in the tv\u2019s network settings.' },
+          { q: 'roku', a: 'on the roku: settings › system › advanced system settings › control by mobile apps › network access: default or permissive.' },
+          { q: 'fire tv', a: '1. settings › my fire tv › about: select the device name 7 times.\n2. back to my fire tv › developer options › adb debugging: on.\n3. connect in tvz remote and choose allow (tick \u201calways allow\u201d) on the tv.\nnewer fire tv models with vega os are not supported yet.' },
+          { q: 'android tv and google tv', a: 'pick the tv in the app and type the 6-character code the tv shows. if no code appears, update the android tv remote service (google tv remote service) on the tv.' }
+        ]},
+        { title: 'purchases', items: [
+          { q: 'restore my purchase', a: 'settings › tvz remote pro › restore purchases, signed in with the same apple account you bought with.' },
+          { q: 'cancel or get a refund', a: 'cancel anytime in iphone settings › your name › subscriptions. refunds are handled by apple at reportaproblem.apple.com.' }
+        ]}
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

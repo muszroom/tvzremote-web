@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>og</title>
+  <style>
+    @font-face {
+      font-family: Outfit;
+      font-style: normal;
+      font-weight: 400 800;
+      font-display: swap;
+      src: url("../fonts/outfit-latin.woff2") format("woff2");
+    }
+    html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; background: #2A1B17; }
+    .card {
+      width: 1200px;
+      height: 630px;
+      background: #2A1B17;
+      color: #FFF4E6;
+      font-family: Outfit, sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 80px 96px;
+      box-sizing: border-box;
+      position: relative;
+    }
+    .sun {
+      position: absolute;
+      right: -80px;
+      top: -80px;
+      width: 280px;
+      height: 280px;
+      border-radius: 50%;
+      background: #FFC93C;
+    }
+    .brand { display: flex; align-items: center; gap: 20px; position: relative; }
+    .brand img { width: 88px; height: 88px; }
+    .wordmark { font-size: 48px; letter-spacing: -0.04em; }
+    .wordmark b { font-weight: 800; }
+    .wordmark span { font-weight: 400; color: #BFA9A0; }
+    h1 {
+      position: relative;
+      margin: 48px 0 0;
+      font-size: 72px;
+      line-height: 0.98;
+      font-weight: 800;
+      letter-spacing: -0.045em;
+      max-width: 920px;
+    }
+    h1 em { font-style: normal; color: #FF5B4A; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="sun"></div>
+    <div class="brand">
+      <img src="../assets/logo.svg" width="88" height="88" alt="">
+      <div class="wordmark"><b>tvz</b> <span>remote</span></div>
+    </div>
+    <h1>the tv remote that <em>stays connected.</em></h1>
+  </div>
+</body>
+</html>
