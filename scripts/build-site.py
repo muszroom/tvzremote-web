@@ -298,6 +298,7 @@ def render_home(code: str, html_lang: str, og_locale: str, direction: str, pack:
           <p class="lede">{t(s, "hero_lede")}</p>
           <div class="hero-actions">
             <a class="btn btn-coral btn-lg" href="[APP STORE LINK]">{t(s, "cta_store")}</a>
+            <span class="btn btn-surface"><span>{t(s, "cta_play")}</span></span>
             <a class="btn btn-surface" href="#how">{t(s, "cta_how")}</a>
           </div>
           <ul class="checks">
