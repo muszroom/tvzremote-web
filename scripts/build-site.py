@@ -287,7 +287,7 @@ def render_home(code: str, html_lang: str, og_locale: str, direction: str, pack:
         <a class="hide-sm" href="#pricing">{t(s, "nav_pricing")}</a>
         <a class="hide-sm" href="{support}">{t(s, "nav_help")}</a>
 {lang_switcher(code, "home", s["lang_label"])}
-        <a class="btn btn-coral" href="[APP STORE LINK]">{t(s, "nav_download")}</a>
+        <span class="btn btn-coral"><span>{t(s, "nav_download")}</span></span>
       </nav>
     </header>
 
@@ -297,7 +297,7 @@ def render_home(code: str, html_lang: str, og_locale: str, direction: str, pack:
           <h1>{t(s, "hero_h1")}</h1>
           <p class="lede">{t(s, "hero_lede")}</p>
           <div class="hero-actions">
-            <a class="btn btn-coral btn-lg" href="[APP STORE LINK]">{t(s, "cta_store")}</a>
+            <span class="btn btn-coral btn-lg"><span>{t(s, "cta_store")}</span></span>
             <span class="btn btn-surface"><span>{t(s, "cta_play")}</span></span>
             <a class="btn btn-surface" href="#how">{t(s, "cta_how")}</a>
           </div>
@@ -515,7 +515,7 @@ def render_home(code: str, html_lang: str, og_locale: str, direction: str, pack:
         <div class="cta">
           <div class="cta-sun" aria-hidden="true"></div>
           <h2>{t(s, "cta_h2")}</h2>
-          <a class="btn btn-ink" href="[APP STORE LINK]">{t(s, "cta_btn")}</a>
+          <span class="btn btn-ink"><span>{t(s, "cta_btn")}</span></span>
         </div>
       </section>
     </main>

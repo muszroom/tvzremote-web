@@ -40,11 +40,12 @@ sh scripts/generate-og.sh
 
 Każdy push na `main` uruchamia workflow [`.github/workflows/pages.yml`](.github/workflows/pages.yml) i publikuje stronę na GitHub Pages. Folder `design/` zostaje w repozytorium jako źródło projektu i nie trafia na produkcję.
 
-Repozytorium `muszroom/tvzremote-web` jest teraz **prywatne**. Plan GitHub Free publikuje Pages tylko z publicznych repozytoriów. Zanim domena zadziała:
+Plan GitHub Free publikuje Pages tylko z publicznych repozytoriów. Jednorazowo, w tej kolejności:
 
 1. https://github.com/muszroom/tvzremote-web › **Settings › General › Danger Zone › Change repository visibility › Public**
-2. **Settings › Pages › Source: GitHub Actions** (workflow może też włączyć Pages sam przy następnym pushu na `main`)
-3. Zakładka **Actions** › **Deploy GitHub Pages** › **Re-run jobs**, jeśli pierwszy przebieg był przed zmianą widoczności
+2. **Settings › Pages › Build and deployment › Source: GitHub Actions**. Trzeba to kliknąć ręcznie: token workflow nie ma prawa włączyć Pages.
+3. **Settings › Pages › Custom domain**: `tvzremote.app` › **Save**. Przy publikacji przez Actions GitHub nie czyta pliku `CNAME`, domena działa tylko z ustawień.
+4. Zakładka **Actions** › **Deploy GitHub Pages** › **Run workflow** (gałąź `main`)
 
 Albo zostaw repo prywatne i przejdź na GitHub Pro.
 
@@ -64,11 +65,11 @@ GitHub zaleca najpierw dodać domenę w ustawieniach repozytorium, a dopiero pot
 2. Wejdź na https://github.com/muszroom/tvzremote-web
 3. **Settings › Pages**
 4. **Build and deployment › Source**: wybierz **GitHub Actions**
-5. Poczekaj, aż workflow **Deploy GitHub Pages** na `main` zakończy się na zielono (zakładka **Actions**)
+5. **Actions › Deploy GitHub Pages › Run workflow** i poczekaj, aż zakończy się na zielono
 6. W **Custom domain** wpisz `tvzremote.app` i kliknij **Save**
 7. Jeśli GitHub pokaże komunikat DNS Check – na tym etapie może być jeszcze czerwony; to normalne, dopóki nie ustawisz rekordów w Hostingerze
 
-Plik `CNAME` z wartością `tvzremote.app` jest już w repozytorium.
+Plik `CNAME` z wartością `tvzremote.app` jest już w repozytorium. Przy publikacji przez Actions GitHub go nie czyta, więc krok 6 jest konieczny.
 
 ### 2. Usuń w Hostingerze rekordy, które się gryzą
 
@@ -141,21 +142,13 @@ W **Settings › Pages** przy domenie powinien pojawić się zielony DNS check.
 
 Jeśli **Enforce HTTPS** jest wyszarzone, poczekaj na DNS i odśwież stronę ustawień. Nie wyłączaj Pages i nie usuwaj domeny w trakcie wystawiania certyfikatu.
 
-## Placeholdery do uzupełnienia przed startem
+## Po premierze w sklepach
 
-Uzupełnione:
+Do premiery strona pokazuje App Store i Google Play jako „wkrótce”, bez linków i bez daty. Gdy aplikacja będzie w sklepie:
 
-- `[COMPANY NAME]` = PAF WORKS spółka z ograniczoną odpowiedzialnością
-- `[ADDRESS]` = Gdańska 31, 85-005 Bydgoszcz, Poland
-- `[COUNTRY]` = Poland
+1. W `scripts/build-site.py` zamień `<span class="btn …">` przy `nav_download`, `cta_store`, `cta_play` i `cta_btn` na `<a class="btn …" href="…">` z adresem sklepu
+2. Zmień te cztery teksty we wszystkich plikach `scripts/i18n/`
+3. Gdy pojawi się App Store ID, odkomentuj w `head_common` znacznik `apple-itunes-app` i wpisz numer
+4. Uruchom `python3 scripts/build-site.py`
 
-Zostają widoczne, dopóki nie zostaną uzupełnione:
-
-- `[APP STORE LINK]`
-- `[LAUNCH DATE]`
-
-Po pojawieniu się App Store ID odkomentuj w `<head>` każdej strony:
-
-```html
-<meta name="apple-itunes-app" content="app-id=APP_ID">
-```
+Przy każdej zmianie polityki prywatności albo regulaminu zmień też datę w `privacy_updated` albo `terms_updated`.

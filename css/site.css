@@ -233,7 +233,7 @@ span.ltr-block {
   padding: 12px 22px;
   min-height: 48px;
 }
-.btn-coral:hover { color: var(--bg); filter: brightness(1.05); }
+a.btn-coral:hover { color: var(--bg); filter: brightness(1.05); }
 .btn-lg {
   font-size: 18px;
   padding: 16px 28px;
