@@ -150,7 +150,7 @@
   "privacy_5_h": "5. when you write to us",
   "privacy_5_p": "if you email us, we receive your email address and whatever you write, including a diagnostics report if you choose to paste one. we use it only to answer you, and delete it within 24 months after the conversation ends. the legal basis is our legitimate interest in answering your request (art. 6(1)(f) gdpr).",
   "privacy_6_h": "6. what we don’t do",
-  "privacy_6_p": "no tracking across apps or websites, no advertising identifiers, no analytics or crash-reporting services, no selling or sharing of data. in apple’s terms: data not collected. google play counts everything that leaves the phone, so there we list photos, videos and typed text: processed only for a moment, optional and not shared. what google’s billing library sends is described in point 4.",
+  "privacy_6_p": "no tracking across apps or websites, no advertising identifiers, no analytics or crash-reporting services, no selling or sharing of data. in apple’s terms: data not collected. google play counts everything that leaves the phone, so there we list photos, videos and typed text: processed only for a moment, optional and not shared. purchase history is listed there too, because google play handles and confirms purchases: it is needed for pro to work, it is not shared and it doesn’t reach us. the only data listed as shared is diagnostics: the technical information google’s billing library sends to google. it can’t be turned off. details are in point 4.",
   "privacy_7_h": "7. your tv",
   "privacy_7_p": "your tv’s maker has its own privacy policy for what the tv itself does. tvz remote only sends the tv the commands you press, the text you type and the photos and videos you choose.",
   "privacy_8_h": "8. children",
